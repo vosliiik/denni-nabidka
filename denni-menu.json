@@ -1,9 +1,42 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "day_label": null,
-  "soup": null,
-  "soup_price": null,
-  "items": [],
-  "updated_at": "02.12.2026 06:53",
-  "found": false
+  "soup": "Drůbeží vývar s těstovinou",
+  "soup_price": "45 Kč",
+  "items": [
+    {
+      "name": "Hráškový krém s krutony",
+      "price": "45 Kč"
+    },
+    {
+      "name": "Masové kuličky v rajské omáčce, houskový knedlík",
+      "price": "185 Kč"
+    },
+    {
+      "name": "Masové kuličky v rajské omáčce, těstoviny",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Pštrosí vejce, bramborová kaše, okurka",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Kašperská vepřová játra, bramboráčky",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Čočka s klobásou, volské oko, okurka",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Smažený zauzený sýr, vařené brambory, tatarská omáčka",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Čočka, volská oka, kyselá okurka",
+      "price": "159 Kč"
+    }
+  ],
+  "updated_at": "03.12.2026 06:27",
+  "found": true
 }
