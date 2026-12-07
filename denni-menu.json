@@ -1,42 +1,30 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "day_label": null,
-  "soup": "Hovězí vývar s těstovinou a zeleninou",
+  "soup": "Vepřový vývar s těstovinou a zeleninou",
   "soup_price": "45 Kč",
   "items": [
     {
-      "name": "BURGER s kuřecím masem v černé housce se slaninou, čedarem, BBQ omáčkou, zeleninou, hranolky",
-      "price": "219 Kč"
+      "name": "Medailonky z vepřové panenky, přírodní přeliv, šťouchané brambory",
+      "price": "187 Kč"
     },
     {
-      "name": "Hovězí maso v rajské omáčce, těstoviny",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Kašperská vepřová játra, bramboráčky",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Pečené uzené maso, bramborový knedlík, špenát",
+      "name": "Vepřová směs, bramboráčky",
       "price": "185 Kč"
     },
     {
-      "name": "Kuřecí kousky s žampiony, rýže",
+      "name": "Kuřecí steak s mozzarellou a rajčaty, hranolky",
       "price": "180 Kč"
     },
     {
-      "name": "Smažený camembert, hranolky, tatarská omáčka",
+      "name": "Domácí plněné bramborové knedlíky uzeným masem, zelí, cibulka",
       "price": "180 Kč"
     },
     {
-      "name": "Palačinka s nutellou, banánem a šlehačkou, sypaná grankem",
-      "price": "129 Kč"
-    },
-    {
-      "name": "Palačinka s marmeládou a šlehačkou, sypaná grankem",
-      "price": "99 Kč"
+      "name": "Palačinka plněná šunkou a čedarem, zelná obloha",
+      "price": "159 Kč"
     }
   ],
-  "updated_at": "04.12.2026 18:18",
+  "updated_at": "07.12.2026 18:31",
   "found": true
 }
