@@ -1,30 +1,38 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "day_label": null,
   "soup": "Husí vývar s těstovinou",
   "soup_price": "45 Kč",
   "items": [
     {
-      "name": "Vepřový guláš, bramboráčky",
+      "name": "Kulajda s hříbky",
+      "price": "49 Kč"
+    },
+    {
+      "name": "Vepřový plátek na slanině, šťouchané brambory",
       "price": "180 Kč"
     },
     {
-      "name": "Krůtí kousky s medovo-hořčičnou omáčkou, hranolky",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Kuřecí prso, rokforová omáčka, těstoviny",
+      "name": "Kuřecí steak s brusinkami a nivou, opečené brambory",
       "price": "180 Kč"
     },
     {
-      "name": "Pečená jitrnice, vařené brambory, hořčice, cibule",
-      "price": "179 Kč"
+      "name": "Pečené uzené maso, bramborová kaše, okurka",
+      "price": "180 Kč"
     },
     {
-      "name": "Smažený sýr, vařené brambory, tatarská omáčka",
+      "name": "Kuřecí čína, rýže",
       "price": "180 Kč"
+    },
+    {
+      "name": "Čočka s klobásou, volské oko, okurka",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Čočka, volská oka, kyselá okurka",
+      "price": "159 Kč"
     }
   ],
-  "updated_at": "08.12.2026 21:41",
+  "updated_at": "09.12.2026 20:35",
   "found": true
 }
