@@ -3,36 +3,7 @@
   "day_label": null,
   "soup": null,
   "soup_price": null,
-  "items": [
-    {
-      "name": "Hráškový krém s krutony",
-      "price": "45 Kč"
-    },
-    {
-      "name": "Kulajda s hříbky",
-      "price": "49 Kč"
-    },
-    {
-      "name": "Medailonky z vepřové panenky, švestková omáčka, hranolky",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Krůtí řízečky, domácí bramborový salát",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Kuřecí kapsa, plněná anglickou slaninou a hermelínam, šťouchané brambory",
-      "price": "185 Kč"
-    },
-    {
-      "name": "Vepřové nudličky na žampionech, rýže",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Smažený květák, vařené brambory, tatarská omáčka",
-      "price": "175 Kč"
-    }
-  ],
-  "updated_at": "11.12.2026 00:04",
-  "found": true
+  "items": [],
+  "updated_at": "11.12.2026 01:48",
+  "found": false
 }
