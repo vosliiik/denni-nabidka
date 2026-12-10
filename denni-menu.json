@@ -1,38 +1,38 @@
 {
   "date": "2026-12-10",
   "day_label": null,
-  "soup": "Husí vývar s těstovinou",
-  "soup_price": "45 Kč",
+  "soup": null,
+  "soup_price": null,
   "items": [
+    {
+      "name": "Hráškový krém s krutony",
+      "price": "45 Kč"
+    },
     {
       "name": "Kulajda s hříbky",
       "price": "49 Kč"
     },
     {
-      "name": "Vepřový plátek na slanině, šťouchané brambory",
+      "name": "Medailonky z vepřové panenky, švestková omáčka, hranolky",
+      "price": "189 Kč"
+    },
+    {
+      "name": "Krůtí řízečky, domácí bramborový salát",
+      "price": "189 Kč"
+    },
+    {
+      "name": "Kuřecí kapsa, plněná anglickou slaninou a hermelínam, šťouchané brambory",
+      "price": "185 Kč"
+    },
+    {
+      "name": "Vepřové nudličky na žampionech, rýže",
       "price": "180 Kč"
     },
     {
-      "name": "Kuřecí steak s brusinkami a nivou, opečené brambory",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Pečené uzené maso, bramborová kaše, okurka",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Kuřecí čína, rýže",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Čočka s klobásou, volské oko, okurka",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Čočka, volská oka, kyselá okurka",
-      "price": "159 Kč"
+      "name": "Smažený květák, vařené brambory, tatarská omáčka",
+      "price": "175 Kč"
     }
   ],
-  "updated_at": "10.12.2026 00:41",
+  "updated_at": "10.12.2026 22:26",
   "found": true
 }
