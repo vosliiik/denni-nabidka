@@ -3,7 +3,40 @@
   "day_label": null,
   "soup": null,
   "soup_price": null,
-  "items": [],
-  "updated_at": "11.12.2026 02:31",
-  "found": false
+  "items": [
+    {
+      "name": "Domácí bramboračka",
+      "price": "45 Kč"
+    },
+    {
+      "name": "Květákový krém",
+      "price": "45 Kč"
+    },
+    {
+      "name": "Pečené králičí stehno, bramborový a houskový knedlík, špenát",
+      "price": "189 Kč"
+    },
+    {
+      "name": "Hovězí maso ve znojemské omáčce, jasmínová rýže",
+      "price": "189 Kč"
+    },
+    {
+      "name": "Plněný paprikový lusk vepřovým masem, vařené brambory",
+      "price": "185 Kč"
+    },
+    {
+      "name": "Kuřecí plátek, bylinková omáčka, opečené brambory",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Pikantní vepřový guláš, bramboráčky",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Smažený vepřový řízek, domácí bramborový salát",
+      "price": "180 Kč"
+    }
+  ],
+  "updated_at": "11.12.2026 23:35",
+  "found": true
 }
