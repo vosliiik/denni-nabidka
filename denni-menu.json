@@ -1,42 +1,38 @@
 {
   "date": "2026-12-12",
   "day_label": null,
-  "soup": null,
-  "soup_price": null,
+  "soup": "Drůbeží vývar s těstovinou",
+  "soup_price": "45 Kč",
   "items": [
     {
       "name": "Domácí bramboračka",
       "price": "45 Kč"
     },
     {
-      "name": "Květákový krém",
-      "price": "45 Kč"
+      "name": "Pečené kachní stehýnko, houskový knedlík, zelí",
+      "price": "209 Kč"
     },
     {
-      "name": "Pečené králičí stehno, bramborový a houskový knedlík, špenát",
+      "name": "Krůtí řízečky, domácí bramborový salát",
       "price": "189 Kč"
     },
     {
-      "name": "Hovězí maso ve znojemské omáčce, jasmínová rýže",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Plněný paprikový lusk vepřovým masem, vařené brambory",
+      "name": "Masová směs(kuřecí a vepřové maso), bramboráčky",
       "price": "185 Kč"
     },
     {
-      "name": "Kuřecí plátek, bylinková omáčka, opečené brambory",
-      "price": "180 Kč"
+      "name": "Vepřová kapsa plněná anglickou slaninou a švestkou, šťouchané brambory",
+      "price": "185 Kč"
     },
     {
-      "name": "Pikantní vepřový guláš, bramboráčky",
-      "price": "180 Kč"
+      "name": "Kuřecí plátek, bylinková omáčka, hranolky",
+      "price": "185 Kč"
     },
     {
-      "name": "Smažený vepřový řízek, domácí bramborový salát",
+      "name": "Smažený camembert, vařené brambory, tatarská omáčka",
       "price": "180 Kč"
     }
   ],
-  "updated_at": "12.12.2026 00:58",
+  "updated_at": "12.12.2026 02:14",
   "found": true
 }
