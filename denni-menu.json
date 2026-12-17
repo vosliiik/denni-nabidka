@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "day_label": null,
   "soup": "Drůbeží vývar s těstovinou",
   "soup_price": "45 Kč",
@@ -9,26 +9,30 @@
       "price": "45 Kč"
     },
     {
-      "name": "Králičí stehýnko na smetaně, houskový knedlík",
+      "name": "Pečené kachní stehýnko, houskový knedlík, zelí",
+      "price": "199 Kč"
+    },
+    {
+      "name": "Řízečky z vepřové panenky, bramborový salát",
       "price": "189 Kč"
     },
     {
-      "name": "Špikovaná panenka, přírodní přeliv, šťouchané brambory",
+      "name": "Smetanové houbové rizoto s vepřovou panenkou, sýr",
       "price": "189 Kč"
     },
     {
-      "name": "Kuřecí steak se šunkou, broskví a sýrem, hranolky",
-      "price": "185 Kč"
-    },
-    {
-      "name": "Vepřové plátek na houbách, jasmínová rýže",
+      "name": "Přírodní vepřový steak, zelené fazolky s anglickou slaninou",
       "price": "180 Kč"
     },
     {
-      "name": "Sýrový špíz (hermelín, niva, eidam)  v trojobalu, vařené brambory, tatarská omáčka",
+      "name": "Kuřecí steak s mozzarellou a rajčaty, šťouchané brambory",
       "price": "180 Kč"
+    },
+    {
+      "name": "Kuřecí roládka plněná anglickou slaninou a hermelínem, hranolky",
+      "price": "183 Kč"
     }
   ],
-  "updated_at": "16.12.2026 20:14",
+  "updated_at": "17.12.2026 13:20",
   "found": true
 }
