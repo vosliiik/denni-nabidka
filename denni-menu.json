@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "day_label": null,
-  "soup": "Drůbeží vývar s těstovinou",
+  "soup": "Uzený vývar s těstovinou",
   "soup_price": "45 Kč",
   "items": [
     {
-      "name": "Zelná s kolbásou",
+      "name": "Hráškový krém s krutony",
       "price": "45 Kč"
     },
     {
-      "name": "Pečené kachní stehýnko, houskový knedlík, zelí",
-      "price": "199 Kč"
-    },
-    {
-      "name": "Řízečky z vepřové panenky, bramborový salát",
+      "name": "Restovaný losos gorbuša, vařené brambory, citron, zeleninová obloha",
       "price": "189 Kč"
     },
     {
-      "name": "Smetanové houbové rizoto s vepřovou panenkou, sýr",
+      "name": "Hovězí guláš, bramboráčky",
       "price": "189 Kč"
     },
     {
-      "name": "Přírodní vepřový steak, zelené fazolky s anglickou slaninou",
+      "name": "Hovězí guláš, houskový knedlík",
+      "price": "189 Kč"
+    },
+    {
+      "name": "Kuřecí plátek, pepřovo-smetanová omáčka, šťouchané brambory",
+      "price": "185 Kč"
+    },
+    {
+      "name": "Vepřové výpečky, bramborový a houskový knedlík, zelí",
       "price": "180 Kč"
     },
     {
-      "name": "Kuřecí steak s mozzarellou a rajčaty, šťouchané brambory",
+      "name": "Holandský řízek, bramborová kaše, okurka",
       "price": "180 Kč"
-    },
-    {
-      "name": "Kuřecí roládka plněná anglickou slaninou a hermelínem, hranolky",
-      "price": "183 Kč"
     }
   ],
-  "updated_at": "17.12.2026 16:33",
+  "updated_at": "18.12.2026 12:53",
   "found": true
 }
