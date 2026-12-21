@@ -1,38 +1,30 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "day_label": null,
-  "soup": "Uzený vývar s těstovinou",
+  "soup": "Hovězí vývar s těstovinou a zeleninou",
   "soup_price": "45 Kč",
   "items": [
     {
-      "name": "Hráškový krém s krutony",
-      "price": "45 Kč"
-    },
-    {
-      "name": "Restovaný losos gorbuša, vařené brambory, citron, zeleninová obloha",
+      "name": "Pečený pstruh na másle, vařené brambory, citron",
       "price": "189 Kč"
     },
     {
-      "name": "Hovězí guláš, bramboráčky",
+      "name": "Hovězí nudličky na slanině, bramboráčky",
       "price": "189 Kč"
     },
     {
-      "name": "Hovězí guláš, houskový knedlík",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Kuřecí plátek, pepřovo-smetanová omáčka, šťouchané brambory",
-      "price": "185 Kč"
-    },
-    {
-      "name": "Vepřové výpečky, bramborový a houskový knedlík, zelí",
+      "name": "Vepřová směs, hranolky",
       "price": "180 Kč"
     },
     {
-      "name": "Holandský řízek, bramborová kaše, okurka",
+      "name": "Pečené uzené maso, bramborová kaše, okurka",
+      "price": "180 Kč"
+    },
+    {
+      "name": "Smažený zauzený sýr, vařené brambory, tatarská omáčka",
       "price": "180 Kč"
     }
   ],
-  "updated_at": "18.12.2026 16:16",
+  "updated_at": "21.12.2026 14:29",
   "found": true
 }
