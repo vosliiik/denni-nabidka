@@ -1,30 +1,7 @@
 {
-  "date": "2026-12-28",
+  "date": null,
   "day_label": null,
-  "soup": "Drůbeží vývar s těstovinou",
-  "soup_price": "45 Kč",
-  "items": [
-    {
-      "name": "Pečený pstruh na másle, vařené brambory, citron",
-      "price": "193 Kč"
-    },
-    {
-      "name": "Krůtí maso v sýrové omáčce, opečené brambory",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Vepřový steak s volským okem, batátové hranolky",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Maďarské kuřecí nudličky, hranolky",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Smažený camembert, vařené brambory, tatarská omáčka",
-      "price": "180 Kč"
-    }
-  ],
-  "updated_at": "28.12.2026 20:04",
-  "found": true
+  "soup": null,
+  "items": [],
+  "found": false
 }
