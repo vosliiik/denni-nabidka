@@ -1,34 +1,9 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "day_label": null,
-  "soup": "Masový vývar se zeleninou těstovinou",
-  "soup_price": "45 Kč",
-  "items": [
-    {
-      "name": "Gulášová",
-      "price": "48 Kč"
-    },
-    {
-      "name": "Medailonky z vepřové panenky, brusinkový přeliv, šťouchané brambory",
-      "price": "189 Kč"
-    },
-    {
-      "name": "Katův šleh, bramboráčky",
-      "price": "185 Kč"
-    },
-    {
-      "name": "Kuřecí steak se šunkou, broskví a sýrem, opečené brambory",
-      "price": "185 Kč"
-    },
-    {
-      "name": "Smažený vepřový karbanátek, bramborová kaše, kyselá okurka",
-      "price": "180 Kč"
-    },
-    {
-      "name": "Smažená niva, hranolky, tatarská omáčka",
-      "price": "180 Kč"
-    }
-  ],
-  "updated_at": "30.12.2026 17:28",
-  "found": true
+  "soup": null,
+  "soup_price": null,
+  "items": [],
+  "updated_at": "31.12.2026 14:48",
+  "found": false
 }
